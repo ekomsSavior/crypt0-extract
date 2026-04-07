@@ -43,14 +43,15 @@ Detection Methods
 
 ## Makefile for crypt0-extract
 
-
+```
 BINARY = crypt0-extract
 VERSION = 2.0.0
 BUILD_TIME = $(shell date -u '+%Y-%m-%d_%H:%M:%S')
 GIT_HASH = $(shell git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 LDFLAGS = -ldflags="-s -w -X main.Version=$(VERSION) -X main.BuildTime=$(BUILD_TIME) -X main.GitHash=$(GIT_HASH)"
+```
 
-.PHONY: all build clean install cross-all test release help
+all build clean install cross-all test release help
 
 all: build
 
