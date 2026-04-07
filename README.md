@@ -1,7 +1,4 @@
 # crypt0-extract
-Advanced memory scraping tool for cryptographic key extraction
-
-# crypt0-extract v2.0 - Enterprise Memory Extraction Suite
 
 Advanced memory scraping tool for cryptographic key extraction from running processes. Designed for embedded systems forensics, penetration testing, and security research.
 
