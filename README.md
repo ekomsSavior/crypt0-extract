@@ -288,7 +288,7 @@ sudo ./crypt0-extract -pid 1337 -json -output keys.json
 Example 3: Hashcat format for password cracking
 
 3. Hashcat-compatible output
-4. 
+
 sudo ./crypt0-extract -pid 1337 -hashcat -format hex
 
 
